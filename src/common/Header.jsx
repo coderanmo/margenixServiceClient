@@ -22,7 +22,7 @@ export default function Header() {
 
   const pagesDropdown = [
     { name: "Cart", link: "/cart" },
-    { name: "Check Cart", link: "/check-out" },
+    { name: "Service Form", link: "/check-out" },
   ];
 
   // ✅ Fetch user data safely
